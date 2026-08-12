@@ -1,4 +1,4 @@
-<h1 align="center">Opa, eu sou o Diogo Souza 👋</h1>
+<h1 align="center">Olá, eu sou o Diogo Souza 👋</h1>
 
 <p align="center">
   <b>Cientista da Computação • Desenvolvedor FullStack Pleno • 21 anos</b><br>
